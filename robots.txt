@@ -1,0 +1,20 @@
+User-agent: *
+Allow: /
+
+# AI & Answer Engine Crawlers (AEO / AI Search Discovery)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+Sitemap: https://spdigitaljourney.com/Balaji-Steel---Pipe-Fittings/sitemap.xml
